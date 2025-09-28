@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id = "num">0</p>
+    <button id = "start"> 시작 </button>
+    <button id = "stop"> 중지 </button>
+
+    <script> 
+        const num = document.getElementById("num"); 
+        const start = document.getElementById("start"); 
+        const stop = document.getElementById("stop"); 
+        
+        let intervalId;
+        
+        start.addEventListener("click", function(){ 
+            if (!intervalId) {
+                intervalId = setInterval(function(){  
+                    let num1 = parseInt(num.innerHTML) + 1; 
+                    num.innerHTML = num1;  
+                }, 1000); 
+            }
+        }); 
+        
+        stop.addEventListener("click", function(){
+            clearInterval(intervalId);
+            intervalId = null; 
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>이재환 개발자 샘플 페이지</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f8f9fa;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #4a90e2, #357abd);
+      color: white;
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.8em;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 1.2em;
+    }
+
+    nav {
+      background-color: #fff;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      padding: 15px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav a {
+      margin: 0 20px;
+      text-decoration: none;
+      color: #4a90e2;
+      font-weight: bold;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: #2c5282;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    section {
+      margin-bottom: 60px;
+    }
+
+    h2 {
+      color: #4a90e2;
+      border-left: 5px solid #4a90e2;
+      padding-left: 10px;
+      margin-bottom: 20px;
+    }
+
+    .card-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 20px;
+      list-style-type: none;
+      padding-left: 0;
+    }
+
+    .card-list li {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card-list li:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+
+    .card-list li a {
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+      display: block;
+    }
+
+    .card-list li a:hover {
+      color: #4a90e2;
+    }
+
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    footer a {
+      color: #4a90e2;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>이재환 개발자 포트폴리오</h1>
+    <p>웹 개발자 & 프론트엔드 엔지니어</p>
+  </header>
+
+  <nav>
+    <a href="#about">소개</a>
+    <a href="#skills">기술 스택</a>
+    <a href="#projects">프로젝트</a>
+    <a href="#assignments">과제 모음</a>
+    <a href="#contact">연락처</a>
+  </nav>
+
+  <main>
+    <section id="about">
+      <h2>소개</h2>
+      <p>안녕하세요, 저는 이재환입니다. 웹 개발을 좋아하며, 사용자 경험과 성능 최적화에 관심이 많은 프론트엔드 개발자입니다.</p>
+    </section>
+
+    <section id="skills">
+      <h2>기술 스택</h2>
+      <ul class="card-list">
+        <li>HTML, CSS, JavaScript</li>
+        <li>React, Vue.js</li>
+        <li>Node.js, Express</li>
+        <li>Git & GitHub</li>
+        <li>RESTful API 설계</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>과제 1</h2>
+      <ul class="card-list">
+        <li><a href="style1.html">샘플 페이지 1</a></li>
+        <li><a href="style2.html">샘플 페이지 2</a></li>
+        <li><a href="nostyle.html">노스타일 페이지</a></li>
+        <li><a href="example.html">Bootstrap 기반 example</a></li>
+        <li><a href="https://getbootstrap.com/docs/5.3/examples/jumbotron/" target="_blank">Bootstrap 참고 페이지</a></li>
+      </ul>
+    </section>
+
+    <section id="assignments">
+      <h2>과제 2</h2>
+      <ul class="card-list">
+        <li><a href="form1.html">노스타일 form1 페이지</a></li>
+        <li><a href="form1_css.html">css form1 페이지</a></li>
+        <li><a href="form1_js.html">js form1 페이지</a></li>
+        <li><a href="form_practice.html">form practice 페이지</a></li>
+      </ul>
+    </section>
+
+    <section id="assignments">
+      <h2>과제 4</h2>
+      <ul class="card-list">
+        <li><a href="lab1.html">카운트 업 & 중지하기</a></li>
+        <li><a href="lab2.html">웹 사이트 첫 방문자 환영 메세지 만들기</a></li>
+        <li><a href="lab3.html">REST API에서 데이터 조회하기</a></li>
+        <li><a href="lab4.html">JS AJAX를 이용한 CRUD실습</a></li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>연락처</h2>
+      <p>이메일: <a href="mailto:jaehwan4562@gmail.com">jaehwan4562@gmail.com</a></p>
+      <p>GitHub: <a href="https://github.com/JaeLong03" target="_blank">https://github.com/JaeLong03</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 이재환. All rights reserved.</p>
+  </footer>
+</body>
+</html>

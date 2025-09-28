@@ -1,0 +1,31 @@
+{
+  "students": [
+    {
+      "id": "f6e6",
+      "name": "Tom ",
+      "age": "115"
+    },
+    {
+      "name": "Jaehwan",
+      "age": "12",
+      "id": "b542"
+    },
+    {
+      "name": "Kim",
+      "age": "123",
+      "id": "8991"
+    }
+  ],
+  "courses": [
+    {
+      "id": "1",
+      "cname": "Open source studio",
+      "credit": 3
+    },
+    {
+      "id": "2",
+      "cname": "Programming studio",
+      "credit": 2
+    }
+  ]
+}
